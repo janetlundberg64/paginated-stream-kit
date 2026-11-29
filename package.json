@@ -1,6 +1,6 @@
 {
   "name": "paginated-stream-kit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-dependency ESM library that reads fixed-size pages from seekable byte sources by offset and length.",
   "type": "module",
   "main": "src/index.js",
